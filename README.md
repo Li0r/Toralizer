@@ -1,16 +1,18 @@
-Toralizer Project Documentation:
+# Toralizer Project Documentation:
 -------------------------------
-Goal:
+## Goal:
 creat a Toralizer - a basic tool like curl that uses tor network for the requests, to "curl" to differnt pages
 withput reviling our IP.
 
-Documentation:
+## Documentation:
 I wrote in toralizer.h file.
 
-NOTE:
+## NOTE:
 Tor is needed for the tool to run. The tool is for a linux x86_64.
 
-Example:
+## Example:
+
+```
 $ ./toralizer www.google.com 443
     [-] Connected succefully to Tor proxy at 127.0.0.1:9050
     [-] Handshake have been sent.
@@ -53,3 +55,4 @@ $ ./toralizer www.google.com 443
 
     [-] Connection is closed.
 
+```
